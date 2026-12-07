@@ -1,0 +1,413 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;    
+}
+
+body {
+    background-color: #f5f8fa;
+    color: #333;
+}
+
+header {
+    background-color: #174A6E;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    font-weight: bold;
+}
+
+.logo {
+    color: white;
+    font-size: 28px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 50px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+.nav-links a:hover {
+    color: #ffd166;
+}
+
+.hero {
+    height: 500px;
+    background:url("download.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-size: 100% 100%;
+    color:#164863
+    
+}
+
+section div h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    color:black
+}
+.c{
+    color:red
+}
+
+section div p {
+    font-size: 19px;
+    margin-bottom: 30px;
+    font-weight: bold;
+}
+
+/* Buttons */
+.btn {
+    background-color: #ec691f;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn:hover {
+    transform: translateY(8px);
+}
+
+/* Introduction */
+.intro {
+    text-align: center;
+    padding: 60px 12%;
+    background-color: white;
+}
+
+.intro h2 {
+    color:#2878b5;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.intro p {
+    font-size: 17px;
+    line-height: 1.8;
+    font-weight: bold;
+}
+
+/* Common Sections */
+.section {
+    padding: 55px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    color:#2878b5;
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+section div img{
+    border-radius:8px ;
+    object-fit: cover;
+    width: 100%;
+    height: 200px;
+
+}
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 30px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto 70px;
+    align-items: stretch;
+}
+
+.card {
+    background-color: white;
+    width: 100%;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+}
+
+.card:hover {
+    transform: translateY(10px);
+}
+
+
+.card h3 {
+    color: #2878b5;
+    margin: 18px 10px 10px;
+}
+
+.card p {
+    padding: 0 15px 20px;
+    line-height: 1.6;
+    font-size: 15px;
+}
+
+.center {
+    margin-top: 35px;
+}
+
+/* Why Choose Us */
+.why-us {
+    text-align: center;
+    padding: 55px 8%;
+    background-color: #e2f0f4;
+}
+
+.why-us h2 {
+    color: #063b50;
+    margin-bottom: 30px;
+    font-size: 20px;
+}
+
+.features {
+    display: flex;
+    gap: 25px;
+}
+
+.features div {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    
+}
+
+.features h3 {
+    color: #087e8b;
+    margin-bottom: 12px;
+}
+
+.features p {
+    line-height: 1.6;
+    color:	#4338CA;
+    font-size: 17px;
+}
+footer p{
+    font-weight: bold;
+}
+
+.page-banner {
+    background: linear-gradient(120deg, #087e8b, #063b50);
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.page-banner h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.page-banner p {
+    font-size: 18px;
+}
+
+/* Package Cards */
+.package-card {
+    background-color: white;
+    width: 300px;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+    transition: 0.3s;
+}
+
+.package-card:hover {
+    transform: translateY(-8px);
+}
+
+.package-card h3 {
+    color: #063b50;
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.package-card h2 {
+    color: #ff9f1c;
+    margin-bottom: 10px;
+}
+
+.package-card hr {
+    margin: 20px 0;
+}
+
+.package-card p {
+    margin: 15px 0;
+}
+
+.package-card .btn {
+    margin-top: 15px;
+}
+
+/* Contact Section */
+.contact-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    padding: 60px 8%;
+    flex-wrap: wrap;
+}
+
+.contact-info {
+    flex: 1 1 250px;
+    padding: 25px;
+}
+
+.contact-info h2 {
+    color: #063b50;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    margin: 20px 0;
+    line-height: 1.6;
+}
+
+.contact-form {
+    flex: 1 1 350px;
+    max-width: 500px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.contact-form h2 {
+    color: #063b50;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.contact-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 15px;
+}
+
+.contact-form textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.contact-form button {
+    margin-top: 20px;
+    width: 100%;
+}
+
+/* Footer */
+footer {
+    background-color: #063b50;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        height: 400px;
+    }
+
+    .hero-content h1 {
+        font-size: 32px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .section {
+        padding: 40px 5%;
+    }
+
+    .card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .package-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .contact-section {
+        padding: 35px 5%;
+        gap: 20px;
+    }
+
+    .page-banner h1 {
+        font-size: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .logo {
+        font-size: 24px;
+    }
+
+    .nav-links {
+        gap: 12px;
+    }
+
+    .nav-links a {
+        font-size: 14px;
+    }
+
+    .hero-content h1 {
+        font-size: 27px;
+    }
+
+    .intro {
+        padding: 40px 7%;
+    }
+
+    .section h2,
+    .why-us h2 {
+        font-size: 25px;
+    }
+}
+
+
